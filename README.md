@@ -19,6 +19,7 @@ The full project is available in this repository: notebooks, training pipeline, 
 
 | What | Where |
 |---|---|
+| 📊 Original dataset | [Image Dataset of Ten Classes of Durian Leaf Diseases — Mendeley Data](https://data.mendeley.com/datasets/mhjwyb5p48/1) |
 | 📄 Final report (PDF) | [`Our_Code/Self-Supervised Learning for Image Classification.pdf`](Our_Code/Self-Supervised%20Learning%20for%20Image%20Classification.pdf) |
 | 🖥️ Live Gradio demo notebook | [`Our_Code/cse-475-live-demo-gradio.ipynb`](Our_Code/cse-475-live-demo-gradio.ipynb) |
 | 🧪 Supervised CNNs (Assignment 01) | [`Our_Code/cse-475-assignment-01-group-b.ipynb`](Our_Code/cse-475-assignment-01-group-b.ipynb) |
@@ -29,7 +30,9 @@ The full project is available in this repository: notebooks, training pipeline, 
 
 ## Dataset
 
-**Image Dataset of Ten Classes of Durian Leaf Diseases** — [Mendeley Data, `mhjwyb5p48`](https://data.mendeley.com/datasets/mhjwyb5p48/1)
+**Original dataset:** *Image Dataset of Ten Classes of Durian Leaf Diseases* — Mendeley Data
+
+🔗 https://data.mendeley.com/datasets/mhjwyb5p48/1
 
 | Train | Validation | Test | Total |
 |---:|---:|---:|---:|
