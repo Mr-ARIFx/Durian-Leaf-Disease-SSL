@@ -155,7 +155,7 @@ Course: CSE 475 — Machine Learning & Computer Vision · Instructor: Dr. Md Rif
 | Md Sabbir Hossain | 2022-3-60-024 |
 | Md Ariful Islam Opi | 2023-1-60-141 |
 | Kazi Arman Hossain | 2023-1-60-044 |
-| Imtiaz Ahmed Tajun | 2023-1-60-166 |
+| Imtiaz Ahmed Tajun| 2023-1-60-166 |
 
 ---
 
